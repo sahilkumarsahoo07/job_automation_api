@@ -1,0 +1,37 @@
+# FastAPI core
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Pydantic (included via FastAPI, but can be pinned separately if needed)
+pydantic==2.5.0
+
+# MongoDB
+pymongo==4.6.0
+dnspython==2.4.2
+
+# PDF parsing
+PyMuPDF==1.23.8  # Provides the 'fitz' module
+
+# Natural Language Processing
+spacy==3.7.2
+# Remember to download the model after install:
+# python -m spacy download en_core_web_sm
+
+# Web scraping
+selenium==4.15.2
+undetected-chromedriver==3.5.4  # Optional, in case you later want to use stealth scraping
+
+# Browser driver management (if needed)
+webdriver-manager==4.0.1  # Optional utility for auto-managing ChromeDriver
+
+# Optional utilities
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Development
+python-dotenv==1.0.0
+
+
+# pip install undetected-chromedriver  (install)

@@ -32,6 +32,12 @@ lxml==4.9.3
 
 # Development
 python-dotenv==1.0.0
+passlib[bcrypt]
+python-jose[cryptography]
+undetected-chromedriver
+
+scikit-learn
 
 
 # pip install undetected-chromedriver  (install)
+# python -m spacy download en_core_web_sm
